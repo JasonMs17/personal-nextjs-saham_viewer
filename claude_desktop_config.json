@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "emiten-database": {
+      "command": "python",
+      "args": [
+        "-m",
+        "mcp_server.emiten_database_server"
+      ],
+      "env": {
+        "VITE_SUPABASE_URL": "${env:VITE_SUPABASE_URL}",
+        "VITE_SUPABASE_ANON_KEY": "${env:VITE_SUPABASE_ANON_KEY}"
+      }
+    }
+  }
+}
